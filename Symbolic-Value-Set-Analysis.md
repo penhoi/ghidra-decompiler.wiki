@@ -7,3 +7,5 @@ Symbolic VSA uses symbolic values instead of concrete values to do the interpret
 Symbolic VSA is very powerful to infer the data structures for binary-level code as it can easily expose the memory access patterns.  Basically, it can treat each symbol like VRDI as a memory scope. Therefore,  the same instruction that accesses memory [VRBX], [VRBX+4], [VRBX+8], etc can be easily inferred as accessing an array. Meanwhile, several instructions that access memory [VRDI] and [VRDI+8] can be inferred to access a structure.
 
 Currently, symbolic VSA is applied to infer one-dimension array, data structure, as well as function parameters. The following work will apply it to infer classes and inter-function analysis.
+
+The file path of the current implementation is located at ./redev/SymbolicVSA.java
