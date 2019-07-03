@@ -7,3 +7,5 @@
 4. Copy script "SymboicVSA.java" to fold $HOME/ghidra_scripts, so Ghidra's script manager can find it.
 
 5. Open Ghidra's script manager: "Window" -> "Script Manager". Then find out "SymboicVSA.java" to run.
+
+6. SymbolicVSA would list its findings in the sub-window "Console".
